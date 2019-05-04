@@ -3,3 +3,6 @@
 * https://forum.archive.openwrt.org/viewtopic.php?id=70578
 
 * http://www.aracne.name/linnotes/2009/05/openwrt-kamikaze-wi-fiethernet-bridging-with-parprouted/
+
+* https://wiki.openvz.org/Multiple_network_interfaces_and_ARP_flux
+* http://linux-ip.net/html/ether-arp.html
